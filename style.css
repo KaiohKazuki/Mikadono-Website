@@ -13,16 +13,26 @@ html {
     scroll-behavior: smooth;
 }
 body {
+    background-image: radial-gradient(rgba(17, 17, 17, 0.16) 1.25px, transparent 1.25px);
+    background-size: 20px 20px;
+    background-color: #fbf9f4;
     margin: 0;
-    font-family: "Times New Roman", Times, serif;
-    color: var(--taupe);
-    background: #fff;
     overflow-x: clip;
 }
 button {
     font-family: inherit;
 }
 h1, h2, h3 {
+    color: var(--ink);
+    font-family: 'Kalam', cursive;
+    font-weight: bold;
+    color: #e32417;
+    display: inline-block;
+    transform: rotate(-3deg);
+}
+p {
+    font-family: 'Besley', serif;
+    font-weight: 500;
     color: var(--ink);
 }
 main section {
@@ -82,7 +92,7 @@ header img:hover {
     height: 100vh;
     width: 100%;
     overflow: hidden;
-    background-image: url(Image/Home/Desktop.png);
+    background-image: url(Image/Home/Desktop.webp);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -106,11 +116,12 @@ header img:hover {
     bottom: 0;
     width: 100%;
     height: 50vh;
-    background: linear-gradient(to top, white, rgba(255, 255, 255, 0));
+    background: linear-gradient(to top, #fbf9f4, rgba(255, 255, 255, 0));
     z-index: 3;
 }
 .Title {
-    height: clamp(200px, 20vw, 500px);
+    height: clamp(150px, 20vw, 500px);
+    top: 15vw;
     position: absolute;
     left: 12%;
     z-index: 2;
@@ -152,21 +163,23 @@ header img:hover {
     width: auto;
     flex: none;
     transition: transform 1s ease-in-out;
-    margin-top: -10vw;
+
 }
 .Home2 img:hover {
     transform: rotate(15deg);
 }
 .Home2 h2 {
-    font-size: calc(5vw + 1px);
+    font-size: calc(4vw + 1px);
     margin: 0 0 0.3em;
 }
 .Home2 p {
-    font-size: calc(2.5vw - 2px);
+    font-size: calc(2vw - 2px);
     line-height: 1.45;
     margin: 0;
-    height: 40vw;
+    height: 20vw;
     overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--taupe) transparent;
 }
 
 /********************************************************************** Characters **********************************************************************/
@@ -202,6 +215,8 @@ header img:hover {
     position: absolute;
     top: 0;
     left: 4%;
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--ink);
     transform: translateY(-50%);
     z-index: 4;
     margin: 0;
@@ -230,12 +245,16 @@ header img:hover {
     backdrop-filter: blur(6px);
     overflow: hidden;
 }
+.Container p::-webkit-scrollbar {
+    display: none;
+}
 .Name {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     flex: none;
     opacity: 1;
+    transform: rotate(0);
     transition: opacity 0.5s ease;
 }
 .Name h2 {
@@ -244,6 +263,7 @@ header img:hover {
     line-height: 1.05;
     color: var(--ink);
     color: black;
+    transform: rotate(0);
 }
 .Name h3 {
     margin: 0 6% 0 0;
@@ -252,6 +272,7 @@ header img:hover {
     line-height: 1.1;
     color: var(--ink);
     color: black;
+    transform: rotate(0);
 }
 .Container p {
     flex: 1;
@@ -264,12 +285,13 @@ header img:hover {
     color: var(--ink);
     opacity: 1;
     transition: opacity 0.5s ease;
+    transform: rotate(0);
     color: black;
 }
 /********************************************************************** Flip **********************************************************************/
 .Flip {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 3vw;
     width: 90%;
     margin: 0 auto;
@@ -310,10 +332,9 @@ header img:hover {
     object-fit: cover;
     z-index: 0;
 }
-.Card:hover, .Card:focus-within {
+.Card:hover, Card:focus-within{
     transform: rotateY(180deg);
 }
-
 /********************************************************************** Button **********************************************************************/
 .Back button, .Hide {
     position: relative;
@@ -351,6 +372,12 @@ header img:hover {
     color: #fff;
     transform: translateY(-15%);
 }
+.SakB:hover {
+    background-color: #ea4d9e;
+    box-shadow: 0px 15px 20px rgba(46, 229, 157, 0.4);
+    color: #fff;
+    transform: translateY(-15%);
+}
 .Back button:active {
     transform: translateY(-1%);
 }
@@ -383,6 +410,7 @@ header img:hover {
     margin: 7vw 0 4vw;
     font-size: calc(9vw + 1px);
     color: white;
+    transform: rotate(0);
 }
 .Galler {
     width: 100%;
@@ -473,10 +501,11 @@ header img:hover {
     margin: 0 0 0.4em;
     font-size: calc(3.2vw + 1px);
     color: white;
+    transform: rotate(0);
 }
 .VA p {
     margin: 0;
-    font-size: calc(1.9vw + 1px);
+    font-size: calc(1.8vw + 1px);
     line-height: 1.4;
     color: white;
 }
@@ -485,6 +514,7 @@ header img:hover {
     margin: 4vw 0 3vw;
     font-size: calc(7vw + 1px);
     color: white;
+    transform: rotate(0);
 }
 .Other {
     display: grid;
@@ -503,6 +533,7 @@ header img:hover {
     text-align: center;
     font-size: calc(2vw + 1px);
     color: white;
+    transform: rotate(0);
 }
 .Other img {
     width: 100%;
@@ -543,6 +574,7 @@ header img:hover {
 .NewsTake h2 {
     margin: 0 0 0.5em;
     font-size: calc(3.6vw + 1px);
+    transform: rotate(0);
 }
 .NewsTake p {
     margin: 0;
@@ -611,6 +643,446 @@ header img:hover {
     transform: none;
 }
 
+/********************************************************************** Fan Site **********************************************************************/
+#Fansite {
+    margin-top: 10%;
+    margin-bottom: 10vw;
+    width: 100%;
+    padding: 8vw 4vw 10vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #332f2f;
+    font-family: system-ui, -apple-system, sans-serif;
+    position: relative;
+    border-top: 2vw solid rgb(224, 115, 115);
+    border-bottom: 2vw solid rgb(224, 115, 115);
+}
+#Fansite h1 {
+    font-size: 7vw;
+    color: white;
+    transform: rotate(0);
+    margin: 0 0 3vw;
+    text-align: center;
+}
+.Arts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.Arts h2 {
+    font-size: 5vw;
+    transform: rotate(-2deg);
+    margin: 0 0 6vw;
+    width: 100%;
+    align-self: flex-start;
+    color: #332f2f;
+    -webkit-text-stroke: 0.1vh rgb(253, 253, 253);
+    margin-top: 10%;
+    text-align: center;
+}
+.Fanart {
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    width: 100%;
+}
+.FanCard {
+    position: relative;
+    border: 0.45vh solid var(--cream);
+    border-radius: 1.2vw;
+    overflow: hidden;
+    background-color: #1f1c1c;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.FanCard:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+}
+.FanCard img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.Fan1, .Fan2, .Fan3 {
+    display: grid;
+    gap: 2vw;
+    width: 100%;
+}
+.Fan1 {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 auto 2vw;
+    grid-column: span 6;
+    aspect-ratio: 16 / 5;
+}
+.Fan2 {
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 auto 2vw;
+    grid-column: span 3;
+    aspect-ratio: 1 / 0;
+}
+.Fan3{
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 auto 2vw;
+    grid-column: span 4;
+    aspect-ratio: 3 / 1;
+}
+.Credit {
+    position: absolute;
+    bottom: -10%;
+    left: 0;
+    right: 0;
+    padding: 0.5em 0.8em 1em;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85), transparent);
+    color: var(--cream);
+    font-family: 'Besley', serif;
+    font-size: 2vw;
+    text-align: left;
+    pointer-events: none;
+}
+
+.PutArtWrap {
+    margin-top: 3vw;
+    width: 100%;
+}
+.PutArtHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1vw;
+    padding: 0 0.5vw;
+}
+.PutArtHeader h3 {
+    margin: 0;
+    font-size: clamp(20px, 3vw, 42px);
+    color: var(--cream);
+    transform: rotate(0);
+}
+.PutArtCaru {
+    margin: 0;
+    height: 22vw;
+    min-height: 190px;
+    background-color: #252222;
+    border: 0.35vh solid rgba(255, 253, 240, 0.25);
+}
+.PutArtCaru::after {
+    left: 0;
+    background: linear-gradient(to left, rgba(51, 47, 47, 0), #332f2f);
+}
+.PutArtCaru::before {
+    right: 0;
+    background: linear-gradient(to right, rgba(51, 47, 47, 0), #332f2f);
+}
+.PutArtCaru .GalCard img {
+    flex: 0 0 auto;
+    height: 85%;
+    aspect-ratio: 3 / 4;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 253, 240, 0.6);
+}
+
+/********************************************************************** Editor **********************************************************************/
+.card-grid {
+    display: grid;
+    gap: 24px;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column: span 3;
+    aspect-ratio: 1 / 0;
+}
+.card {
+    position: relative;
+    height: 30vw;
+    border-radius: 3vw;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid rgba(255, 253, 240, 0.22);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+    background-color: #1e1e1e;
+    -webkit-tap-highlight-color: transparent;
+}
+.card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease-in-out;
+}
+.static-img {
+    opacity: 1;
+    z-index: 1;
+}
+.gif-img {
+    opacity: 0;
+    z-index: 2;
+}
+.gradient-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
+    z-index: 3;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.like-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;    
+    backdrop-filter: blur(4px);
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+.like-btn:hover {
+   transform: scale(1.1);
+   background: rgba(0, 0, 0, 0.7);
+}
+.like-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: #ffffff;
+    transition: fill 0.3s ease, transform 0.2s ease;
+}
+.like-btn.liked svg {
+    fill: #ff3b5c;
+    transform: scale(1.15);
+}
+.text-box {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    z-index: 4;
+    background-color: rgba(20, 20, 20, 0.85);
+    color: #ffffff;
+    padding: 12px 16px;
+    border-radius: 1vw;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(4px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.text-box h3 {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 2vw;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+    transform: none;
+}
+.visit-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #121212;
+    text-decoration: none;
+    font-size: 1vw;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.visit-btn:hover {
+    background-color: #e2e2e2;
+    transform: translateY(-1px);
+}
+.card.is-hovered .static-img {
+    opacity: 0;
+}
+.card.is-hovered .gif-img {
+    opacity: 1;
+}
+.card.is-hovered .gradient-overlay {
+    opacity: 1;
+}
+.card.is-hovered .text-box {
+    opacity: 1;
+                transform: translateY(0);
+                pointer-events: auto;
+            }
+
+/********************************************************************** End **********************************************************************/
+.hero-stage {
+    min-height: 100vh;
+    margin-bottom: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(24px, 4vw, 64px);
+}
+.hero-inner {
+    width: 100%;
+    max-width: 1380px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(24px, 4vw, 64px);
+}
+.collage-col {
+    position: relative;
+    flex: 0 0 58%;
+    max-width: 58%;
+    aspect-ratio: 16 / 10.6;
+}
+.stamp-frame {
+    position: absolute;
+    padding: clamp(8px, 0.95vw, 14px);
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.14));
+    cursor: pointer;
+    transition: transform 0.35s ease, filter 0.35s ease, z-index 0s;
+    background-image:
+    radial-gradient(circle at 0 50%, transparent 3.5px, #ffffff 4px),
+    radial-gradient(circle at 100% 50%, transparent 3.5px, #ffffff 4px),
+    radial-gradient(circle at 50% 0, transparent 3.5px, #ffffff 4px),
+    radial-gradient(circle at 50% 100%, transparent 3.5px, #ffffff 4px);
+    background-size: 14px 14px;
+    background-position: left center, right center, top center, bottom center;
+    background-repeat: repeat-y, repeat-y, repeat-x, repeat-x;
+}
+.stamp-frame::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    background-color: #ffffff;
+    z-index: 0;
+    pointer-events: none;
+}
+.stamp-photo {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.stamp-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.stamp-frame:hover .stamp-photo img,
+.stamp-frame:focus-visible .stamp-photo img {
+    transform: scale(1.03);
+}
+.frame-top-left {
+    top: 1.5%;
+    left: 2.5%;
+    width: 39%;
+    aspect-ratio: 16 / 10.5;
+    transform: rotate(4.2deg);
+    z-index: 1;
+}
+.frame-main {
+    top: 15%;
+    left: 3.5%;
+    width: 89%;
+    aspect-ratio: 16 / 10.2;
+    transform: rotate(-3.5deg);
+    z-index: 3;
+}
+.frame-bottom-right {
+    bottom: -4%;
+    right: -4.5%;
+    width: 54%;
+    aspect-ratio: 16 / 10.5;
+    transform: rotate(-6.2deg);
+    z-index: 2;
+}
+.frame-top-left:hover,
+.frame-top-left:focus-visible {
+    transform: rotate(1.5deg) translateY(-8px) scale(1.04);
+    filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.2));
+    z-index: 6;
+}
+.frame-main:hover,
+.frame-main:focus-visible {
+    transform: rotate(-1.8deg) translateY(-6px) scale(1.02);
+    filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.18));
+    z-index: 5;
+}
+.frame-bottom-right:hover,
+.frame-bottom-right:focus-visible {
+    transform: rotate(-2.5deg) translateY(-8px) scale(1.05);
+    filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.2));
+    z-index: 6;
+}
+.title-col {
+    flex: 0 0 40%;
+    max-width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: clamp(12px, 2vw, 32px);
+}
+.title-main {
+    width: 100%;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    color: #222222;
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    margin-bottom: clamp(14px, 1.8vw, 26px);
+}
+.title-prefix {
+    display: block;
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(1.55rem, 2.5vw, 2.45rem);
+    color: #4a3554;
+    letter-spacing: 0.02em;
+    margin-left: 38%;
+    margin-bottom: 4px;
+    line-height: 1;
+}
+.title-line-1 {
+    display: block;
+    font-weight: 800;
+    font-size: clamp(2.55rem, 4.55vw, 4.45rem);
+}
+.title-line-2 {
+    display: block;
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(2.55rem, 4.55vw, 4.45rem);
+    margin-left: 8%;
+    margin-top: 0.04em;
+}
+.title-subtitle {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: clamp(0.78rem, 1.05vw, 1.02rem);
+    font-weight: 500;
+    color: #4b484f;
+    letter-spacing: 0.22em;
+    padding-left: 12%;
+}
+
 /********************************************************************** Footer **********************************************************************/
 footer {
     position: relative;
@@ -628,6 +1100,7 @@ footer h2 {
     margin: 0 0 3vw;
     font-size: clamp(30px, 5vw, 110px);
     color: #fff;
+    transform: rotate(0);
 }
 .Account {
     display: flex;
@@ -718,7 +1191,7 @@ footer .ppp {
 
 /********************************************************************** Media Queries **********************************************************************/
 /********************************************************************** Phone Mode **********************************************************************/
-@media (max-width: 500px) {
+@media (max-width: 550px) {
     header {
         height: calc(60px - 2vw);
         width: 90vw;
@@ -736,7 +1209,7 @@ footer .ppp {
 
     /************ Home 1 ************/
     .Home1 {
-        background-image: url(Image/Home/Phone.png);
+        background-image: url(Image/Home/Phone.webp);
     }
     .Icon {
         height: clamp(50vh, 80vh, 100vw);
@@ -747,6 +1220,7 @@ footer .ppp {
         height: calc(45vw - 10px);
         bottom: 15%;
         z-index: 3;
+        top: auto;
     }
     @keyframes title {
         0% { opacity: 0; bottom: 0; }
@@ -767,7 +1241,7 @@ footer .ppp {
         font-size: 8vw;
     }
     .Home2 p {
-        font-size: calc(1vw + 10px);
+        font-size: calc(0.5vw + 10px);
     }
 
     /************ Characters ************/
@@ -800,12 +1274,14 @@ footer .ppp {
     .Container p {
         font-size: 3.5vw;
     }
-    .Hide {
+    .Back button, .Hide {
+        padding: 0.55em 1.3em;
         font-size: 3vw;
     }
     .Flip {
         width: 100%;
         gap: 2vw;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     /************ Gallery ************/
@@ -826,8 +1302,8 @@ footer .ppp {
     .VA img {
         height: 28vw;
     }
-    .VA h3 { font-size: 4.6vw; }
-    .VA p { font-size: 3.4vw; }
+    .VA h3 { font-size: 3.8vw; }
+    .VA p { font-size: 2.4vw; }
     .Other {
         grid-template-columns: repeat(2, 1fr);
         gap: 4vw;
@@ -866,6 +1342,122 @@ footer .ppp {
         margin-top: -5vw;
     }
 
+    /************ Fanart ************/
+    #Fansite h1 {
+        font-size: 9vw;
+    }   
+    .Arts h2 {
+        font-size: 8vw;
+    }       
+    .Fanart {
+        gap: 3vw;
+    }
+    .Credit {
+        font-size: 4vw;
+    }
+    .Fan1 {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .Fan2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .Fan3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .PutArtCaru {
+        height: 44vw;
+    }
+
+    /************ Editor ************/
+    .card-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 12px;
+    }
+    .card {
+        height: 210px;
+    }
+    .text-box {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+    .text-box h3 {
+        font-size: 0.85rem;
+    }
+    .visit-btn {
+        font-size: 0.72rem;
+        padding: 4px 10px;
+    }
+    .like-btn {
+        top: 10px;
+        right: 10px;
+        width: 34px;
+        height: 34px;
+    }
+
+    /************ End ************/
+    .hero-stage {
+        padding: 36px 20px 48px;
+    }
+    
+    .hero-inner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 32px;
+    }
+    
+    .collage-col {
+        flex: none;
+        width: 100%;
+        max-width: 520px;
+        aspect-ratio: 16 / 11.4;
+    }
+    
+    .frame-top-left {
+        top: 0%;
+        left: 2%;
+        width: 41%;
+    }
+    
+    .frame-main {
+        top: 14%;
+        left: 4%;
+        width: 88%;
+    }
+    
+    .frame-bottom-right {
+        bottom: 0%;
+        right: 2%;
+        width: 37%;
+    }
+    
+    .title-col {
+        flex: none;
+        width: 100%;
+        max-width: 440px;
+        align-items: center;
+        text-align: center;
+        padding: 8px 12px;
+    }
+    
+    .title-prefix {
+        margin-left: 0;
+        font-size: clamp(1.45rem, 5.5vw, 1.9rem);
+    }
+    
+    .title-line-1,
+    .title-line-2 {
+        margin-left: 0;
+        font-size: clamp(2.35rem, 9.5vw, 3.35rem);
+    }
+    
+    .title-subtitle {
+        padding-left: 0;
+        font-size: clamp(0.78rem, 3.2vw, 0.95rem);
+        letter-spacing: 0.18em;
+    }
     /************ Footer ************/
     footer {
         padding: 12vw 6vw calc(60px + 10vw);
