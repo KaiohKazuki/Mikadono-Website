@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>  
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mikadono</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Playfair+Display:ital,wght@0,700;0,800;1,400;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Besley:wght@500;600&family=Sedgwick+Ave&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head> 
+    <body>
+        <header>
+            <a href="#Home2"><img src="Image/Home/Link/Home.webp" alt="Home"></a>
+            <a href="#Characters"><img src="Image/Home/Link/Character.webp" alt="Characters"></a>
+            <a href="#News"><img src="Image/Home/Link/News.webp" alt="News"></a>
+            <a href="#Fansite"><img src="Image/Home/Link/Gallery.webp" alt="Fansite"></a>
+        </header>
+
+        <main>
+            <section id="Home" class="Home">
+                <div class="Home1">
+                    <div class="Cont">
+                        <div class="Shadow"></div>
+                        <img src="Image/Home/Title.webp" class="Title" alt="Dealing with Mikadono Sisters Is a Breeze">
+                        <img src="Image/Home/ICON.webp" class="Icon" alt="Icon">
+                    </div>
+                </div>
+                
+                <div id="Home2" class="Home2">
+                    <p class="Cent"><b>✎Note!!</b><br>Interact with the images by clicking or swipping them to get better experience</p>
+                    <div class="Hi">
+                    <div>
+                        <h2>Introduction</h2>
+                        <p><b></span>Dealing with Mikadono Sisters Is a Breeze</b> is a romantic comedy anime series based on the manga by Aya Hirakawa. The story follows an ordinary orphan named Yū Ayase who moves in with three brilliant, high-achieving prodigy sisters known as the "Three Royals," blending heartfelt domestic life with romantic comedy hijinks as they slowly warm up to him.</p>
+                    </div>
+                        <img src="Image/Home/Kazuki.webp" alt="Kazui Image" class="left">
+                    </div>
+                    
+                    <div class="Hi">
+                        <img src="Image/Home/Niko.webp" alt="Niko Image" class="right">
+                    <div class="left">
+                        <h2>History</h2>
+                        <p><b><span></span>Aya Hirakawa</b> the author of the anime started writing and illustrating the original Dealing with Mikadono Sisters Is a Breeze manga series in <b>December 2021</b>
+                            Produced by the animation studio P.A. Works, the television series premiered in Japan on July 9, 2025, with international streaming following on Crunchyroll.</p>
+                    </div>
+                    </div>
+
+                    <div class="Hi">
+                    <div class="right">
+                        <h2>Author</h2>
+                        <p><b><span></span>Aya Hirakawa</b> is a Japanese manga artist best known as the creator, writer, and illustrator of the romantic comedy manga series Dealing with Mikadono Sisters Is a Breeze. </p>
+                    </div>
+                        <img src="Image/Home/Miwa.webp" alt="Miwa Image" class="left">
+                    </div>
+
+                    <div class="Hi">
+                        <img src="Image/Home/Yuu.webp" alt="Yuu Image" class="right">
+                    <div class="left">
+                        <h2>Anime Recap</h2>
+                        <p><b><span></span>Dealing with Mikadono Sisters Is a Breeze</b> is not a feature film, but rather an anime television series (and manga) that follows Yū Ayase, an exceptionally ordinary and grounded orphan who moves in with a wealthy family after the passing of his superstar mother. He finds himself living with three brilliant, high-achieving sisters known at their elite school as the "Three Royals"—each a prodigy in a different field (academics, athletics, and strategy games). Despite their initial coldness and perfectionist pressure, Yū wins them over with his domestic skills, emotional resilience, and care, gradually melting their defenses and sparking romantic comedy hijinks as the gifted sisters all begin falling for him.</p>
+                    </div>
+                    </div>
+                </div>
+
+            </section>
+                
+
+            <section id="Characters" class="Characters">
+                <h1>Character</h1>
+                <div id="Character" class="Character">
+                    <div id="Background"></div>
+                    <div class="Container">
+                        <div id="Name" class="Name">
+                            <h2 id="First" class="First"></h2>
+                            <h3 id="Last" class="Last"></h3>
+                        </div>
+                        <p id="Des" class="Des">Click the cards down below >_<</p>
+                        <button class="Hide" onclick="Hide()" type="button">Hide Content</button>
+                    </div>
+                </div>
+                
+                <div class="Flip">
+                    <div class="Card">
+                        <div class="Front"><img src="Image/Characters/Kazuki1.webp" alt="Kazuki"></div>
+                        <div class="Back"><img src="Image/Characters/Kazuki2.webp" alt="Kazuki"><a href="#Character"><button class="KazuB" type="button" onclick="Kaz()">Who Is She?</button></a></div>
+                    </div>
+
+                    <div class="Card">
+                        <div class="Front"><img src="Image/Characters/Niko1.webp" alt="Niko"></div>
+                        <div class="Back"><img src="Image/Characters/Niko2.webp" alt="Niko"><a href="#Character"><button class="NikoB" type="button" onclick="Nik()">Who Is She?</button></a></div>
+                    </div>
+
+                    <div class="Card">
+                        <div class="Front"><img src="Image/Characters/Miwa1.webp" alt="Miwa"></div>
+                        <div class="Back"><img src="Image/Characters/Miwa2.webp" alt="Miwa"><a href="#Character"><button class="MiwaB" type="button" onclick="Miw()">Who Is She?</button></a></div>
+                    </div>
+
+                    <div class="Card">
+                        <div class="Front"><img src="Image/Characters/Sakura1.webp" alt="Miwa"></div>
+                        <div class="Back"><img src="Image/Characters/Sakura2.webp" alt="Miwa"><a href="#Character"><button class="SakB" type="button" onclick="Sak()">Who Is She?</button></a></div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="Gallery" class="Gallery">
+            <h1>Charactes Gallery</h1>
+                <div class="Galler">
+
+                <div class="VA">
+                    <img src="Image/Gallery/VA/kaz.jpg" alt="kaz">
+                    <div>
+                        <h3>Kazuki Mikadono were<br>Voiced by Yurina Amami</h3>
+                        <p><span></span>One of the three female protagonists of Mikadono Sanshimai wa Angai, Choroi. She is the eldest of the Mikadono Sisters.</p>
+                    </div>
+                </div>
+                    <div class="Caru">
+                        <div class="GalCard">
+                            <img src="Image/Gallery/Kazuki/Kazuki1.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki2.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki3.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki4.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki5.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki6.jpg" alt="Kazuki Image">
+                        </div>
+                        <div aria-hidden class="GalCard">
+                            <img src="Image/Gallery/Kazuki/Kazuki1.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki2.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki3.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki4.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki5.jpg" alt="Kazuki Image">
+                            <img src="Image/Gallery/Kazuki/Kazuki6.jpg" alt="Kazuki Image">
+                        </div>
+                    </div>
+
+                <div class="VA">
+                    <img src="Image/Gallery/VA/nik.webp" alt="nik">
+                    <div>
+                        <h3>Niko Mikadono were<br>Voiced by Aoi Koga</h3>
+                        <p><span></span>Is one of the three female protagonists of Mikadono Sanshimai wa Angai, Choroi. She is the second eldest of the Mikadono Sisters.</p>
+                    </div>
+                </div>
+                    <div class="Caru">
+                        <div class="GalCard">
+                            <img src="Image/Gallery/Niko/Niko1.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko2.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko3.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko4.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko5.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko6.jpg" alt="Niko Image">
+                        </div>
+                        <div aria-hidden class="GalCard">
+                            <img src="Image/Gallery/Niko/Niko1.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko2.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko3.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko4.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko5.jpg" alt="Niko Image">
+                            <img src="Image/Gallery/Niko/Niko6.jpg" alt="Niko Image">
+                        </div>
+                    </div>
+                
+                <div class="VA">
+                    <img src="Image/Gallery/VA/miw.webp" alt="miw">
+                    <div>
+                        <h3>Miwa Mikadono were<br>Voiced by Yoshino Aoyama</h3>
+                        <p><span></span>She is one of the three female protagonists of Mikadono Sanshimai wa Angai, Choroi. She is the youngest of the Mikadono Sisters.</p>
+                    </div>
+                </div>
+                    <div class="Caru">
+                        <div class="GalCard">
+                            <img src="Image/Gallery/Miwa/Miwa1.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa2.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa3.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa4.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa5.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa6.jpg" alt="Miwa Image">
+                        </div>
+                        <div aria-hidden class="GalCard">
+                            <img src="Image/Gallery/Miwa/Miwa1.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa2.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa3.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa4.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa5.jpg" alt="Miwa Image">
+                            <img src="Image/Gallery/Miwa/Miwa6.jpg" alt="Miwa Image">
+                        </div>
+                    </div>
+
+                <div class="VA">
+                    <img src="Image/Gallery/VA/yu.jpg" alt="yu">
+                    <div>
+                        <h3>Ayase Yuu were<br>Voiced by Minami Hinata</h3>
+                        <p><span></span>Is the male protagonist of Mikadono Sanshimai wa Angai, Choroi.</p>
+                    </div>
+                </div>        
+                    <div class="Caru">
+                        <div class="GalCard">
+                            <img src="Image/Gallery/Yuu/Yuu1.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu2.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu3.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu4.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu5.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu6.jpg" alt="Yuu Image">
+                        </div>
+                        <div aria-hidden class="GalCard">
+                            <img src="Image/Gallery/Yuu/Yuu1.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu2.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu3.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu4.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu5.jpg" alt="Yuu Image">
+                            <img src="Image/Gallery/Yuu/Yuu6.jpg" alt="Yuu Image">
+                        </div>
+                    </div>
+        
+                <div class="VA">
+                    <img src="Image/Gallery/VA/sak.jpg" alt="sak">
+                    <div>
+                        <h3>Sakura Yaotome were<br>Voiced by Fuuka Izumi</h3>
+                        <p><span></span>is a recurring character of Mikadono Sanshimai wa Angai, Choroi. She is the self-proclaimed rival of Miwa.</p>
+                    </div>
+                </div>
+                    <div class="Caru">
+                        <div class="GalCard">
+                            <img src="Image/Gallery/Sakura/Sakura1.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura2.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura3.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura4.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura5.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura6.jpg" alt="Sakura Image">
+                        </div>
+                        <div aria-hidden class="GalCard">
+                            <img src="Image/Gallery/Sakura/Sakura1.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura2.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura3.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura4.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura5.jpg" alt="Sakura Image">
+                            <img src="Image/Gallery/Sakura/Sakura6.jpg" alt="Sakura Image">
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Other Characters</h2>
+                    <div class="Other">
+                            <div onclick="Toru()"><img src="Image/Gallery/Toru/Toru.webp" id="Toru" alt="Toru"><h3 id="Toe">Toru Mikadono</h3></div>
+                            <div><img src="Image/Gallery/Subaru.jpg" alt="Subaru"><h3>Subaru Ayase</h3></div>
+                            <div><img src="Image/Gallery/John.webp" alt="John"><h3>John Mikadono</h3></div>
+                            <div><img src="Image/Gallery/BuzzCut.jpg" alt="BuzzCut"><h3>BuzzCut Guy</h3></div>
+                    </div>
+            </section>
+
+
+            <section id="News">
+                <div class="NewsTake">
+                    <div class="IMDb">
+                        <img src="Image/News/IMBT.jpg" alt="IMBT">
+                        <img src="Image/News/1.webp" alt="1">
+                        <img src="Image/News/2.webp" alt="2">
+                        <img src="Image/News/3.webp" alt="3">
+                        <img src="Image/News/4.webp" alt="4">
+                        <img src="Image/News/Name.webp" alt="Name">
+                    </div>
+                
+                    <div>
+                        <h2>Scores & Ratings Breakdown</h2>
+                        <p>
+                            • MyAnimeList: 7.61 / 10 (from 61,061 users; ranked #1770)<br><br>
+                            • IMDb: 7.6 / 10 (from 1.4K users)<br><br>
+                            • Anime News Network: 7.020 arithmetic mean ("Good")
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="Slider">
+                <div class="ImageSlider">
+                    <img src="Image/Slider/1.webp" id="ImageSlide" alt="Slideshow image">
+                </div>
+                <div class="Butt">
+                    <button onclick="BackImage()" type="button">&#10094;</button>
+                    <button class="Count" id="Counter" type="button" tabindex="-1">1 / 31</button>
+                    <button onclick="NextImage()" type="button">&#10095;</button>
+                </div>
+            </section>
+
+
+            <section id="Fansite">
+                <h1>Mikadono Fan Site!!</h1>
+                <div class="Arts">
+                    <h2>FanAtrs</h2>
+                    
+                    <div class="Fanart">
+                        <div class="Fan1">
+                            <div class="FanCard"><img src="Image/Fanart/Retzu3.webp" alt="Fanart by @kaioh_retzu"><p class="Credit">@kaioh_retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/NICKjr.jfif" alt="Fanart by @nicklarken"><p class="Credit">@nicklarken</p></div>
+                        </div>
+
+                        <div class="Fan2">
+                            <div class="FanCard"><img src="Image/Fanart/Nullykon.webp" alt="Fanart by @nullykonyart"><p class="Credit">@nullykonyart</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/NikoEd.webp" alt="Fanart by @saraseo_trustlol"><p class="Credit">@saraseo_trustlol</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Retzu2.webp" alt="Fanart by @kaioh_retzu"><p class="Credit">@kaioh_retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Retzu4.webp" alt="Fanart by @kaioh_retzu"><p class="Credit">@kaioh_retzu</p></div>
+                        </div>
+                        
+                        <div class="Fan3">
+                            <div class="FanCard"><img src="Image/Fanart/Retzu1.webp" alt="Fanart by @kaioh_retzu"><p class="Credit">@kaioh_retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Retzu5.webp" alt="Fanart by @kaioh_retzu"><p class="Credit">@kaioh_retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/SoulXD.webp" alt="Fanart by @soulxd98"><p class="Credit">@soulxd98</p></div>
+                        </div>
+                    </div>
+                    
+                     <div class="PutArtWrap">
+                        <div class="PutArtHeader">
+                            <h3>@put_art30 Arts :></h3>
+                        </div>
+                        <div class="Caru PutArtCaru">
+                            <div class="GalCard">
+                                <img src="Image/Fanart/PutArt30/1.jfif" alt="Fanart by @put_art30 1">
+                                <img src="Image/Fanart/PutArt30/2.jfif" alt="Fanart by @put_art30 2">
+                                <img src="Image/Fanart/PutArt30/3.jfif" alt="Fanart by @put_art30 3">
+                                <img src="Image/Fanart/PutArt30/4.jfif" alt="Fanart by @put_art30 4">
+                                <img src="Image/Fanart/PutArt30/5.jfif" alt="Fanart by @put_art30 5">
+                                <img src="Image/Fanart/PutArt30/6.jfif" alt="Fanart by @put_art30 6">
+                                <img src="Image/Fanart/PutArt30/7.jfif" alt="Fanart by @put_art30 7">
+                                <img src="Image/Fanart/PutArt30/8.jfif" alt="Fanart by @put_art30 8">
+                            </div>
+                            <div aria-hidden="true" class="GalCard">
+                                <img src="Image/Fanart/PutArt30/1.jfif" alt="Fanart by @put_art30 1">
+                                <img src="Image/Fanart/PutArt30/2.jfif" alt="Fanart by @put_art30 2">
+                                <img src="Image/Fanart/PutArt30/3.jfif" alt="Fanart by @put_art30 3">
+                                <img src="Image/Fanart/PutArt30/4.jfif" alt="Fanart by @put_art30 4">
+                                <img src="Image/Fanart/PutArt30/5.jfif" alt="Fanart by @put_art30 5">
+                                <img src="Image/Fanart/PutArt30/6.jfif" alt="Fanart by @put_art30 6">
+                                <img src="Image/Fanart/PutArt30/7.jfif" alt="Fanart by @put_art30 7">
+                                <img src="Image/Fanart/PutArt30/8.jfif" alt="Fanart by @put_art30 8">
+                            </div>
+                        </div>
+                    </div>
+
+
+                <div class="Animation">
+                    <h2>Animations</h2>
+
+                    <div class="Fanart">
+                        <div class="Fan1">
+                            <div class="FanCard"><img src="Image/Fanart/Animation/Waynie.webp" autoplay loop muted playsinline><p class="Credit">@wayniemate</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Animation/chushakukometan.webp" alt="Animation by @chushakukometan"><p class="Credit">@chushakukometan</p></div>
+                        </div>
+                        
+                        <div class="Fan2">
+                            <div class="FanCard"><img src="Image/Fanart/Animation/Anonymous.gif" alt="Animation by Unknown user"><p class="Credit">@anonymous</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Animation/KaiohRetzu.gif" alt="Animation by KaiohRetzu"><p class="Credit">@kaioh retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Animation/KaiohRetzu2.gif" alt="Animation 2 by KaiohRetzu"><p class="Credit">@kaioh retzu</p></div>
+                            <div class="FanCard"><img src="Image/Fanart/Animation/KaiohRetzu3.webp" alt="Animation 3 by KaiohRetzu"><p class="Credit">@kaioh retzu</p></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="Editor">
+                    <h2>Editors</h2>
+                    
+                    <div class="card-grid">
+                        <!-- Editor 1: 4pathy -->
+                        <div class="card">
+                            <img src="Image/Editors/4pathy.webp" alt="4pathy" class="static-img">
+                            <img src="Image/Editors/Edit/4pathy.webp" alt="4pathy Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like 4pathy">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@_4pathy_</h3>
+                                <a href="https://www.tiktok.com/@_4pathy_" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 2: Ayase_Yuu4 -->
+                        <div class="card">
+                            <img src="Image/Editors/AyaseYuu4.webp" alt="AyaseYuu4" class="static-img">
+                            <img src="Image/Editors/Edit/AyaseYuu4.webp" alt="AyaseYuu4 Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like AyaseYuu4">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@ayase_yuu4</h3>
+                                <a href="https://www.tiktok.com/@ayase_yuu4" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 3: Hahalo -->
+                        <div class="card">
+                            <img src="Image/Editors/Hahalo.webp" alt="Hahalo" class="static-img">
+                            <img src="Image/Editors/Edit/Hahalo.webp" alt="Hahalo Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like Hahalo">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@._.hahalo</h3>
+                                <a href="https://www.tiktok.com/@._.hahalo" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 4: ILOVETHEKAISEN -->
+                        <div class="card">
+                            <img src="Image/Editors/ILOVETHEKAISEN.webp" alt="ILOVETHEKAISEN" class="static-img">
+                            <img src="Image/Editors/Edit/ILOVETHEKAISEN.webp" alt="ILOVETHEKAISEN Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like ILOVETHEKAISEN">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@ilovethekaisen2</h3>
+                                <a href="https://www.tiktok.com/@ilovethekaisen2" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 5: KaiohKazuki -->
+                        <div class="card">
+                            <img src="Image/Editors/KaiohKazuki.webp" alt="KaiohKazuki" class="static-img">
+                            <img src="Image/Editors/Edit/KaiohKazuki.webp" alt="KaiohKazuki Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like KaiohKazuki">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@kaioh_retzu</h3>
+                                <a href="https://www.tiktok.com/@kaioh_retzu" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 6: KKNinjago11 -->
+                        <div class="card">
+                            <img src="Image/Editors/KKNinjago11.webp" alt="KKNinjago11" class="static-img">
+                            <img src="Image/Editors/Edit/KKNinjago11.webp" alt="KKNinjago11 Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like KKNinjago11">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@kkninjago11</h3>
+                                <a href="https://www.tiktok.com/@kkninjago11" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 7: Miky -->
+                        <div class="card">
+                            <img src="Image/Editors/Miky.webp" alt="Miky" class="static-img">
+                            <img src="Image/Editors/Edit/Miky.webp" alt="Miky Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like Miky">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@penji443</h3>
+                                <a href="https://www.tiktok.com/@penji443" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 8: MiwRiz -->
+                        <div class="card">
+                            <img src="Image/Editors/MiwRiz.webp" alt="MiwRiz" class="static-img">
+                            <img src="Image/Editors/Edit/MiwRiz.webp" alt="MiwRiz Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like MiwRiz">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@editor.miwa</h3>
+                                <a href="https://www.tiktok.com/@editor.miwa" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 9: NikoEd -->
+                        <div class="card">
+                            <img src="Image/Editors/NikoEd.webp" alt="NikoEd" class="static-img">
+                            <img src="Image/Editors/Edit/NikoEd.webp" alt="NikoEd Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like NikoEd">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@saraseo_trustlol</h3>
+                                <a href="https://www.tiktok.com/@saraseo_trustlol" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 10: Sirasu -->
+                        <div class="card">
+                            <img src="Image/Editors/Sirasu.webp" alt="Sirasu" class="static-img">
+                            <img src="Image/Editors/Edit/Sirasu.webp" alt="Sirasu Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like Sirasu">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@sirasuuu6</h3>
+                                <a href="https://www.tiktok.com/@sirasuuu6" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+
+                        <!-- Editor 11: STARS -->
+                        <div class="card">
+                            <img src="Image/Editors/STARS.webp" alt="STARS" class="static-img">
+                            <img src="Image/Editors/Edit/STARS.webp" alt="STARS Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like STARS">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@starsxkiro</h3>
+                                <a href="https://www.tiktok.com/@starsxkiro" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Editor 12: YuuKun -->
+                        <div class="card">
+                            <img src="Image/Editors/YuuKun.webp" alt="YuuKun" class="static-img">
+                            <img src="Image/Editors/Edit/YuuKun.webp" alt="YuuKun Edit" class="gif-img">
+                            <div class="gradient-overlay"></div>
+                            <button class="like-btn" type="button" aria-label="Like YuuKun">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </button>
+                            <div class="text-box">
+                                <h3>@yuuayase0</h3>
+                                <a href="https://www.tiktok.com/@yuuayase0" target="_blank" rel="noopener noreferrer" class="visit-btn">Visit Creator</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <h2>Currently finding more Editors and Artist Please DM me..</h2>
+                </div>
+            </section>
+            
+            <section class="hero-stage">
+                <div class="hero-inner">
+                <div class="collage-col">
+                    <div class="stamp-frame frame-top-left" tabindex="0">
+                        <div class="stamp-photo">
+                            <img src="Image/Slider/4.webp" alt="Mikadono Sisters Chibi Trio">
+                        </div>
+                    </div>
+                    
+                    <div class="stamp-frame frame-main" tabindex="0">
+                        <div class="stamp-photo">
+                            <img src="Image/Slider/18.jpg" alt="Kazuki, Niko, and Miwa Mikadono">
+                        </div>
+                    </div>
+                    
+                    <div class="stamp-frame frame-bottom-right" tabindex="0">
+                        <div class="stamp-photo">
+                            <img src="Image/Slider/20.webp" alt="Miwa Mikadono">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="title-col">
+                    <h1 class="title-main">
+                        <span class="title-prefix">The</span>
+                        <span class="title-line-1">Mikadono</span>
+                        <span class="title-line-2">Sisters</span>
+                    </h1>
+                    <p class="title-subtitle">Kazuki &middot; Niko &middot; Miwa</p>
+                </div>
+            </div>
+        </section>
+        
+        </main>
+
+        <footer>
+            <h2>Contact Information</h2>
+            <div class="Account">
+                <button class="Social" type="button" title="TikTok" aria-label="TikTok" onclick="Tik()"><img src="Image/Home/Contact/Tiktok.webp" alt=""></button>
+                <button class="Social" type="button" title="Gmail" aria-label="Gmail" onclick="Mai()"><img src="Image/Home/Contact/Gmail.webp" alt=""></button>
+                <button class="Social" type="button" title="Facebook" aria-label="Facebook" onclick="Face()"><img src="Image/Home/Contact/Faebook.webp" alt=""></button>
+                <button class="Social" type="button" title="Instagram" aria-label="Instagram" onclick="Gra()"><img src="Image/Home/Contact/Instagram.webp" alt=""></button>
+            </div>
+            <p id="Contact" class="ContactInfo">Tap an icon to see how to reach me</p>
+            <hr>
+            <p>Fan Website ONLY and strictly NOT using it for Engagement</p>
+            <p class="Legal">All characters and artwork belong to their respective owners.</p>
+            <p class="ppp">~Hmph!</p>
+            <a class="ToTop" href="#Home">&uarr; Back to top</a>
+        </footer>
+    </body>
+</html>
